@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "a909ca4ae6be6ef7",
+    "type": "split",
+    "children": [
+      {
+        "id": "0166600719a23f99",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f105962ea10d1a0e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "walkthrough/RECIPE-001.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "RECIPE-001"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8ef4a4d4135d25be",
+    "type": "split",
+    "children": [
+      {
+        "id": "780a6b2f76b858b9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "253baed160c808d5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c8d5a1e7a7f2a40d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "dba3a12f20840eb0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b1d7365ee5433550",
+    "type": "split",
+    "children": [
+      {
+        "id": "8d6463928d8b3c33",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e094ee53aa7fa60d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "walkthrough/RECIPE-001.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "42531b68247c673e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "walkthrough/RECIPE-001.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "6ff6f90df22f9454",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cdabe9e10b819cea",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6ca73bcd02ec9294",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "walkthrough/RECIPE-001.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "f105962ea10d1a0e",
+  "lastOpenFiles": [
+    "spec-fork-summary.md",
+    "examples/09-disallowed-phases-status-reserved.md",
+    "examples/08-rel-edges-xwalk-attrs.md",
+    "examples/08-edges.md",
+    "walkthrough/RECIPE-001.md",
+    "examples/07-vocab-def-include-exclude.md",
+    "examples/07-vocab-def-props-include-exclude.md",
+    "walkthrough/walkthrough-index.md",
+    "examples",
+    "tools/compute-sha.mjs",
+    "tools",
+    "decisions.md",
+    "ideas/llm-wiki-on-sign.md",
+    "walkthrough/STARTER-001.md",
+    "walkthrough",
+    "canon/CONC-001.md",
+    "ideas",
+    "canon/canon-index.md",
+    "canon/apiary-index.md",
+    "canon/BEE-001.md",
+    "canon/BEE-002.md",
+    "canon/CONC-002.md",
+    "Untitled.base",
+    "Harness/omp/decisions.md",
+    "scratchpad.md",
+    "canon",
+    "Harness/omp",
+    "Harness",
+    "Hi.md"
+  ]
+}
